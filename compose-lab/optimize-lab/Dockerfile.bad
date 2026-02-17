@@ -1,0 +1,10 @@
+# Base image with all build tools (Very Heavy)
+FROM golang:1.19
+
+WORKDIR /app
+COPY . .
+
+# Compile the code
+RUN go build -o myapp main.go
+
+CMD ["./myapp"]

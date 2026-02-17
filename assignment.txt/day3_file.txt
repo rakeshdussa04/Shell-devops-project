@@ -1,0 +1,18 @@
+#!/bin/bash
+
+name="rakesh"
+if [ "$name" = "rakesh" ]
+then
+	echo "welcome rakesh"
+else
+	echo "wrong user"
+fi
+if [ -f /home/rakeshd/assignment.txt/day3_file.txt ]
+then
+	echo "file is exist"
+fi
+if [ -r /home/rakeshd/assingment.txt/day3_file.txt ]
+then
+	echo "file is readable"
+fi
+

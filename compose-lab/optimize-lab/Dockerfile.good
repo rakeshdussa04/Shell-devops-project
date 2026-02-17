@@ -1,0 +1,16 @@
+# --- STAGE 1: The Builder ---
+FROM golang:1.19 AS builder
+WORKDIR /app
+COPY . .
+# Build the binary
+RUN go build -o myapp main.go
+
+# --- STAGE 2: The Runner ---
+# Start fresh with a tiny OS (Alpine Linux)
+FROM alpine:latest
+WORKDIR /root/
+
+# COPY ONLY the binary from the 'builder' stage
+COPY --from=builder /app/myapp .
+
+CMD ["./myapp"]

@@ -1,0 +1,30 @@
+#!/bin/bash
+for i in 1 2 3 4 5 
+do
+echo "number : $i"
+done
+
+for i in {1..10}
+do
+	echo "count :$i"
+done
+for day3_file.txt in *.log
+do
+	echo "processing file : $day3_file.txt"
+done
+count=1
+while [ $count -le 5 ]
+do
+	echo "count is :$count"
+	count=$((count+1))
+done
+#!/bin/bash
+
+count=1
+
+until [ $count -gt 5 ]
+do
+    echo "Count is: $count"
+    count=$((count+1))
+done
+

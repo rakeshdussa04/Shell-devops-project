@@ -1,0 +1,6 @@
+#!/bin/bash
+name="Rakesh"
+echo "hello $name, welcome to day2"
+echo "today is date:"
+date
+

@@ -1,0 +1,5 @@
+.vscode*
+.vscode-remote-containers*
+*.log
+node_modules/
+
